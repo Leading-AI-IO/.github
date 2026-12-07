@@ -121,6 +121,7 @@ the **10:80:10 Rule** for human-AI collaboration, and the **AI Orchestrator** as
 | [The AI Forecast Registry](https://github.com/Leading-AI-IO/the-ai-forecast-registry) | AI未来予測の名簿 —— AIの未来をめぐる予測を、決着の前に刻む。 | The AI Forecast Registry — Recording What Was Predicted, Before It Resolves |
 | [the Japan Breach Registry 2026](https://github.com/Leading-AI-IO/the-japan-breach-registry-2026) | 2026年秋、日本の企業・組織を襲った個人情報漏えいの波 ── 事実台帳から分かる客観的分析結果 | The Japan Breach Registry 2026 |
 | [Enterprise Security in The AI Era](https://github.com/Leading-AI-IO/enterprise-security-in-the-ai-era) | パッチの向こう側 ── AI時代のエンタープライズ・セキュリティを、世界の提言から読む | Where the Patch Ends — Reading Enterprise Security in the AI Era from the World’s Proposals |
+| [User Interface in the AI Era](https://github.com/Leading-AI-IO/user-interface-in-the-ai-era) | AI時代のユーザーインターフェース ── 人とAIの関係性を再定義する | User Interface in the AI Era: Redefining the Relationship Between Humans and AI |
 
 All contents are open-sourced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
